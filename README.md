@@ -16,6 +16,7 @@
   - `/rsa reset`：重設提示框位置到螢幕中央。
   - `/rsa preferbar on|off`：切換是否只依據快捷欄狀態 (ON) 或允許後備判斷 (OFF)。
   - `/rsa debug`：輸出診斷資訊（技能 ID、快捷欄 slot、冷卻狀態）。
+<img width="481" height="163" alt="image" src="https://github.com/user-attachments/assets/83f3fa51-859d-40d5-85d1-f3124a0d7100" />
 
 ## 安裝方式
 1. 將此專案 Clone 或下載到本機：
